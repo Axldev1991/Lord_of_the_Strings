@@ -1,0 +1,132 @@
+{
+  "menu_principal": {
+    "tamaño_base": [230, 10],
+    "color_base": { "base": [100, 100, 255], "hover": [150, 150, 255] },
+    "padding": 20,
+    "margin": 10,
+    "posicion": [0, 0],
+    "color": "White",
+    "hover_color": "Gray",
+    "fuente": "cargar_fuente",
+    "activo": "Red",
+    "botones": [
+      { "texto": "Nueva Partida", "accion": "nueva_partida" },
+      { "texto": "Cargar Partida", "accion": "cargar_partida" },
+      { "texto": "Ver Puntajes", "accion": "ver_puntajes" },
+      { "texto": "Salir", "accion": "exit_game" }
+    ]
+  },
+
+  "nueva_partida": {
+    "tamaño_base": [230, 10],
+    "color_base": { "base": [100, 100, 255], "hover": [150, 150, 255] },
+    "padding": 20,
+    "margin": 10,
+    "posicion": [0, 0],
+    "color": "White",
+    "hover_color": "Gray",
+    "fuente": "cargar_fuente",
+    "activo": "Red",
+    "botones": [
+      { "texto": "", "accion": "input_nombre", "tipo": "input_nombre" },
+      { "texto": "Elegir Dificultad", "accion": "elegir_dificultad" },
+      { "texto": "Accesibilidad", "accion": "continuar_accesibilidad" },
+      { "texto": "Comenzar Partida", "accion": "comenzar_partida_nueva" },
+      { "texto": "Volver al Menu", "accion": "volver_al_menu", "dimension_personalizada": [250, 30] }
+    ]
+  },
+
+  "accesibilidad": {
+    "tamaño_base": [60, 30],
+    "opcion_textos": ["SI", "NO"],
+    "color_base": { "base": [100, 100, 255], "hover": [150, 150, 255] },
+    "padding": 20,
+    "margin": 10,
+    "posicion": [0, 0],
+    "color": "White",
+    "hover_color": "Gray",
+    "fuente": "cargar_fuente",
+    "activo": "Red",
+    "botones": [
+      {
+        "texto": "TDAH",
+        "accion": "toggle_opcion",
+        "tipo": "opcion_binaria",
+        "clave": "tdah"
+      },
+      {
+        "texto": "Daltonismo",
+        "accion": "toggle_opcion",
+        "tipo": "opcion_binaria",
+        "clave": "daltonismo"
+      },
+      {
+        "texto": "Autismo",
+        "accion": "toggle_opcion",
+        "tipo": "opcion_binaria",
+        "clave": "autismo"
+      },
+      {
+        "texto": "Volver al Menu",
+        "accion": "nueva_partida",
+        "dimension_personalizada": [250, 30] 
+      }
+    ]
+  },
+
+  "dificultad": {
+    "tamaño_base": [120, 30],
+    "opcion_textos": ["FACIL", "DIFICIL"],
+    "color_base": { "base": [100, 100, 255], "hover": [150, 150, 255] },
+    "padding": 20,
+    "margin": 10,
+    "posicion": [0, 0],
+    "color": "White",
+    "hover_color": "Gray",
+    "fuente": "cargar_fuente",
+    "activo": "Red",
+    "botones": [
+      {
+        "texto": "Dificultad",
+        "accion": "toggle_opcion",
+        "tipo": "opcion_binaria",
+        "clave": "dificultad"
+      },
+      {
+        "texto": "Volver al Menu",
+        "accion": "nueva_partida",
+        "dimension_personalizada": [250, 30] 
+      }
+    ]
+  },
+
+  "cargar_partida": {
+    "tamaño_base": [230, 10],
+    "color_base": { "base": [100, 100, 255], "hover": [150, 150, 255] },
+    "padding": 20,
+    "margin": 30,
+    "posicion": [0, 0],
+    "color": "White",
+    "hover_color": "Gray",
+    "fuente": "cargar_fuente",
+    "activo": "Red",
+    "botones": [
+      { "texto": "", "accion": "input_nombre", "tipo": "input_nombre" },
+      { "texto": "Comenzar Partida", "accion": "comenzar_partida_cargada" },
+      { "texto": "Volver al Menu", "accion": "volver_al_menu" }
+    ]
+  },
+
+  "botones_ingame": {
+    "tamaño_base": [230, 10],
+    "color_base": { "base": [0, 0, 0, 100], "hover": [0, 255, 0] },
+    "padding": 20,
+    "margin": 30,
+    "posicion": [0, 0],
+    "color": "transparente",
+    "hover_color": [200, 118, 62],
+    "fuente": "cargar_fuente",
+    "activo": "Red",
+    "botones":[]
+  }
+}

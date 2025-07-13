@@ -1,0 +1,25 @@
+AXEL (vie 27-06): 
+    - obtener_id_random
+    - buscar_diccionario_por_id
+    - mezclar_lista_opciones
+    - obtener_diccionario_preguntas
+    - convertir_opcion_elegida_a_str
+    - verificar_respuesta
+    NOTA: La mecanica principal comienza obteniendo un ID aleatorio(obtener_id_random), y se lo busca dentro de la lista de diccionarios con todas las pregunas (buscar_diccionario_por_id)
+    Todo esto se ejecuta con la funcion: obtener_diccionario_preguntas, el cual generará una DEEPCOPY del diccionario original, y lo retornará.
+
+    Se reduce significativamente la utilización de parámetros en el resto de funciones, tanto de las mecánicas como de las funciones de UI en consola, ya que utilizamos esta copia del diccionario original, junto con sus claves.
+
+    Al obtener un DC(deepcopy) del diccionario original, ya no es necesario hacer un DC de la lista de opciones, es decir, se mezclan las opciones del diccionario copia, para luego imprimirlas.
+
+    PARA SAULO: modifiqué tus siguientes funciones:
+        - mostrar_pregunta
+            Ahora recibe por parámetro la pregunta, y la lista de opciones a mostrar en consola. Me pareció lo más lógico y lo mínimo e indispensable, ya que es lo que hace la función, no debería de obtener más información de la que te comenté.
+
+        - crear_tablero
+            Ahora recibe un diccionario "player_status" (te lo explico más adelante), la pregunta y la lista de opciones, estas dos últimas porque esta función ejecuta "mostrar_pregunta" por dentro. Pero lo mismo que lo de antes, Solo necesitaba la lista de vidas, puntos, comodin y ayuda, por lo que creé un diccionario con esa info como nos aconsejó Germán en clase.
+            
+        - Cambios de nombres/modularización: hice los siguientes cambios en los archivos:
+            - mostrar_ui -> ui_func (ui functions, todas las funciones referidas a la UI de consola)
+            - data_trivia -> preguntas_lista(no sé, q c yo...)
+            - NUEVO preguntas_func (preguntas_functions, todas las funciones que manejan un diccionario)

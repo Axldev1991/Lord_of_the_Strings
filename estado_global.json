@@ -1,0 +1,16 @@
+{
+        "estado_juego": 0,
+        "botones": "botones",
+        "nivel": 1,
+        "tiempo_jugado": "inicio",
+        "menu": "menu_principal",
+        "nombre": "",
+        "dificultad": false,
+        "tdah": false,
+        "daltonismo": false,
+        "autismo": false,
+        "lista_ids": [],
+        "cargar": true,
+        "musica_actual": null,
+        "tiempo_terminado": false
+    }

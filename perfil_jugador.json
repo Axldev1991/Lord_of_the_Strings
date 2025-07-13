@@ -1,0 +1,469 @@
+{
+    "perfiles": [
+        {
+            "nombre": "nuevo",
+            "puntaje": 0,
+            "tiempo": 0,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": false,
+                "tdah": false,
+                "daltonismo": false,
+                "autismo": false
+            }
+        },
+        {
+            "nombre": "Saulo",
+            "puntaje": 0,
+            "tiempo": 0,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": true,
+                "tdah": false,
+                "daltonismo": true,
+                "autismo": true
+            }
+        },
+        {
+            "nombre": "Carlos",
+            "puntaje": 10,
+            "tiempo": 0,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": true,
+                "tdah": false,
+                "daltonismo": true,
+                "autismo": true
+            }
+        },
+        {
+            "nombre": "Mario",
+            "puntaje": 20,
+            "tiempo": 0,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": true,
+                "tdah": false,
+                "daltonismo": true,
+                "autismo": true
+            }
+        },
+        {
+            "nombre": "Omar",
+            "puntaje": 30,
+            "tiempo": 0,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": true,
+                "tdah": false,
+                "daltonismo": true,
+                "autismo": true
+            }
+        },
+        {
+            "nombre": "Jorgelina",
+            "puntaje": 460,
+            "tiempo": 116.31547951698303,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 1,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": false,
+                "tdah": false,
+                "daltonismo": false,
+                "autismo": false
+            }
+        },
+        {
+            "nombre": "Bautista",
+            "puntaje": 50,
+            "tiempo": 0,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": true,
+                "tdah": false,
+                "daltonismo": true,
+                "autismo": true
+            }
+        },
+        {
+            "nombre": "Michican",
+            "puntaje": 60,
+            "tiempo": 0,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": true,
+                "tdah": false,
+                "daltonismo": true,
+                "autismo": true
+            }
+        },
+        {
+            "nombre": "Lima",
+            "puntaje": 70,
+            "tiempo": 0,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": true,
+                "tdah": false,
+                "daltonismo": true,
+                "autismo": true
+            }
+        },
+        {
+            "nombre": "Samus",
+            "puntaje": 80,
+            "tiempo": 0,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": true,
+                "tdah": false,
+                "daltonismo": true,
+                "autismo": true
+            }
+        },
+        {
+            "nombre": "Logan",
+            "puntaje": 20,
+            "tiempo": 0,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": true,
+                "tdah": false,
+                "daltonismo": true,
+                "autismo": true
+            }
+        },
+        {
+            "nombre": "Elcho",
+            "puntaje": 100,
+            "tiempo": 0,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": true,
+                "tdah": false,
+                "daltonismo": true,
+                "autismo": true
+            }
+        },
+        {
+            "nombre": "Marcelo",
+            "puntaje": 70,
+            "tiempo": 0,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": true,
+                "tdah": false,
+                "daltonismo": true,
+                "autismo": true
+            }
+        },
+        {
+            "nombre": "Macamurri",
+            "puntaje": 130,
+            "tiempo": 0,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": true,
+                "tdah": false,
+                "daltonismo": true,
+                "autismo": true
+            }
+        },
+        {
+            "nombre": "Raleo",
+            "puntaje": 130,
+            "tiempo": 0,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": true,
+                "tdah": false,
+                "daltonismo": true,
+                "autismo": true
+            }
+        },
+        {
+            "nombre": "Kike",
+            "puntaje": 5,
+            "tiempo": 0,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": true,
+                "tdah": false,
+                "daltonismo": true,
+                "autismo": true
+            }
+        },
+        {
+            "nombre": "Sif",
+            "puntaje": -610,
+            "tiempo": 29.384782552719116,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 1,
+            "configuracion": {
+                "dificultad": true,
+                "tdah": false,
+                "daltonismo": false,
+                "autismo": false
+            }
+        },
+        {
+            "nombre": "chino",
+            "puntaje": -310,
+            "tiempo": 25.149515867233276,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 1,
+            "configuracion": {
+                "dificultad": false,
+                "tdah": false,
+                "daltonismo": false,
+                "autismo": false
+            }
+        },
+        {
+            "nombre": "cachiluto",
+            "puntaje": -300,
+            "tiempo": 36.90111017227173,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 1,
+            "configuracion": {
+                "dificultad": true,
+                "tdah": false,
+                "daltonismo": false,
+                "autismo": false
+            }
+        },
+        {
+            "nombre": "Saulooo",
+            "puntaje": 450,
+            "tiempo": 129.49416208267212,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 1,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": true,
+                "tdah": false,
+                "daltonismo": false,
+                "autismo": false
+            }
+        },
+        {
+            "nombre": "Carlin",
+            "puntaje": -240,
+            "tiempo": 29.467735528945923,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 1,
+            "configuracion": {
+                "dificultad": false,
+                "tdah": false,
+                "daltonismo": false,
+                "autismo": false
+            }
+        },
+        {
+            "nombre": "Carlitos2",
+            "puntaje": -320,
+            "tiempo": 29.065680265426636,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 1,
+            "configuracion": {
+                "dificultad": false,
+                "tdah": false,
+                "daltonismo": false,
+                "autismo": false
+            }
+        },
+        {
+            "nombre": "Carlitos3",
+            "puntaje": -430,
+            "tiempo": 23.663990259170532,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 1,
+            "configuracion": {
+                "dificultad": false,
+                "tdah": false,
+                "daltonismo": false,
+                "autismo": false
+            }
+        },
+        {
+            "nombre": "Carlitos4",
+            "puntaje": -480,
+            "tiempo": 24.374438047409058,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 1,
+            "configuracion": {
+                "dificultad": false,
+                "tdah": false,
+                "daltonismo": false,
+                "autismo": false
+            }
+        },
+        {
+            "nombre": "carlitos 6",
+            "puntaje": 30,
+            "tiempo": 39.73892688751221,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 1,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": false,
+                "tdah": false,
+                "daltonismo": false,
+                "autismo": false
+            }
+        },
+        {
+            "nombre": "carlitos7",
+            "puntaje": 10,
+            "tiempo": 17.149658679962158,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 1,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": false,
+                "tdah": false,
+                "daltonismo": false,
+                "autismo": false
+            }
+        },
+        {
+            "nombre": "carlitos8",
+            "puntaje": 10,
+            "tiempo": 16.398547649383545,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 1,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": false,
+                "tdah": false,
+                "daltonismo": false,
+                "autismo": false
+            }
+        },
+        {
+            "nombre": "carlitos9",
+            "puntaje": 10,
+            "tiempo": 12.77516508102417,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 1,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": false,
+                "tdah": false,
+                "daltonismo": false,
+                "autismo": false
+            }
+        },
+        {
+            "nombre": "Axel",
+            "puntaje": -40,
+            "tiempo": 20.301607847213745,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 1,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": true,
+                "tdah": false,
+                "daltonismo": false,
+                "autismo": false
+            }
+        },
+        {
+            "nombre": "Axelll",
+            "puntaje": 460,
+            "tiempo": 142.28874731063843,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 1,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": true,
+                "tdah": false,
+                "daltonismo": false,
+                "autismo": false
+            }
+        },
+        {
+            "nombre": "Frodo",
+            "puntaje": 330,
+            "tiempo": 208.1635136604309,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 1,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": true,
+                "tdah": false,
+                "daltonismo": false,
+                "autismo": false
+            }
+        }
+    ]
+}

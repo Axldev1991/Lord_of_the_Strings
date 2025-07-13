@@ -1,0 +1,22 @@
+{
+    "personaje":[
+        {
+            "puntos": 0,
+            "vidas": 40,
+            "comodin": 2,
+            "ayuda": 1,
+            "ataque": 1,
+            "defensa": 5
+        }
+    ],
+    "enemigo":
+    [
+        {
+            "facil": [1,3],
+            "media": [2,3],
+            "dificil": [2,4]
+        }
+    ]
+
+}
+
