@@ -44,6 +44,7 @@ def mezclar_lista_opciones(lista: list) -> list:
 
 def recortar_mitad_lista(lista: list, tdah: bool, diccionario: dict):
     lista = mezclar_lista_opciones(lista)
+    print(lista)
     longitud = len(lista)
     if tdah and longitud > 3:
         nueva_lista = [diccionario["respuesta_correcta"]]
@@ -51,7 +52,10 @@ def recortar_mitad_lista(lista: list, tdah: bool, diccionario: dict):
             if lista[i] == diccionario["respuesta_correcta"]:
                 continue
             else:
-                nueva_lista.append(lista[i])
+                if len(nueva_lista) == 2:
+                    break
+                else:
+                    nueva_lista.append(lista[i])
         lista = mezclar_lista_opciones(nueva_lista)
     return lista
 

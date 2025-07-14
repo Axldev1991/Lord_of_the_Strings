@@ -464,6 +464,51 @@
                 "daltonismo": false,
                 "autismo": false
             }
+        },
+        {
+            "nombre": "Testeando",
+            "puntaje": 0,
+            "tiempo": 0,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": true,
+                "tdah": true,
+                "daltonismo": false,
+                "autismo": true
+            }
+        },
+        {
+            "nombre": "sdfasda",
+            "puntaje": 0,
+            "tiempo": 0,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": false,
+                "tdah": true,
+                "daltonismo": false,
+                "autismo": false
+            }
+        },
+        {
+            "nombre": "fdfsdfs",
+            "puntaje": 0,
+            "tiempo": 0,
+            "niveles_pasados": 0,
+            "partidas_jugadas": 0,
+            "ganadas": 0,
+            "perdidas": 0,
+            "configuracion": {
+                "dificultad": false,
+                "tdah": true,
+                "daltonismo": false,
+                "autismo": false
+            }
         }
     ]
 }
