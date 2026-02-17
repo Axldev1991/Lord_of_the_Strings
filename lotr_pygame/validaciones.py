@@ -41,6 +41,9 @@ def validar_rango_numerico(numero: int, minimo: int, maximo: int):
 
 
 def convertir_dato(dato: any, tipo_dato) -> int|float|str:
+    """
+    Intenta convertir un dato al tipo especificado.
+    """
     dato = tipo_dato(dato)
     return dato
 

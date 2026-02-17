@@ -1,8 +1,14 @@
 import sys
+import pygame
+from herramientas import *
 from herramientas import *
 from botones_funciones import manejo_botones
 
 def game_over(ventana, estado, fuente):
+    """
+    Renderiza la pantalla de derrota (Game Over).
+    Muestra el puntaje obtenido y un botón para volver al menú.
+    """
     ventana.fill("Black")
     estado["menu"] = "menu_principal"
     fondo = cargar_imagen("lotr_pygame/statics/fondos/gameover.jpg")

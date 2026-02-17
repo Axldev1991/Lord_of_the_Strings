@@ -1,9 +1,15 @@
 from herramientas import *
 from configuracion import *
 from botones_funciones import *
+
 import sys
+import pygame
 
 def obtener_config_menu_actual(estado: dict):
+    """
+    Obtiene la configuración (lista de botones y fuente) para el menú
+    que se está mostrando actualmente según estado['menu'].
+    """
     menu = estado["botones"][estado["menu"]]
     botones = menu["botones"]
     fuente = globals()[menu["fuente"]]()
@@ -11,6 +17,10 @@ def obtener_config_menu_actual(estado: dict):
     return config_menu
 
 def obtener_posicion_boton(menu: dict, i: int):
+    """
+    Calcula la posición (x, y) de un botón en función de su índice
+    en la lista y el layout definido en la configuración del menú.
+    """
     padding = menu["padding"]
     margin = menu["margin"]
     ancho = menu["tamaño_base"][0] + padding
@@ -29,6 +39,10 @@ def crear_dibujar_boton_binario(ventana,
     posicion_base, # Las (x, y) calculadas para esta fila de botones
     i
 ):
+    """
+    Crea y dibuja un par de botones para opciones binarias (Sí/No, Activado/Desactivado).
+    Muestra el estado actual resaltando el botón correspondiente.
+    """
     menu = estado["botones"][estado["menu"]]
     x, y = posicion_base
     clave = menu["botones"][i]["clave"]
@@ -96,6 +110,9 @@ def crear_dibujar_boton_binario(ventana,
     return [boton_1, boton_2]
 
 def crear_dibujar_boton_normal(ventana,mouse_pos,fuente,posicion_base,estado,i):
+    """
+    Crea y dibuja un botón estándar de navegación o acción en el menú.
+    """
     menu = estado["botones"][estado["menu"]]
     dimension_personalizada = menu["botones"][i].get("dimension_personalizada")
     x, y = posicion_base
@@ -141,6 +158,10 @@ def crear_dibujar_boton_normal(ventana,mouse_pos,fuente,posicion_base,estado,i):
     return boton
 
 def dibujar_botones_menu(ventana, mouse_pos, fuente, estado):
+    """
+    Itera sobre la configuración de botones del menú actual y llama a las funciones
+    correspondientes para dibujarlos (normales, binarios o inputs).
+    """
     menu = estado["botones"][estado["menu"]]
     botones_creados = []
     i = 0
@@ -183,6 +204,10 @@ def dibujar_botones_menu(ventana, mouse_pos, fuente, estado):
     return botones_creados
 
 def dibujar_input_menu(estado, fuente, ventana, mouse_pos, mi_input):
+    """
+    Dibuja y gestiona la caja de texto para ingresar el nombre del jugador
+    si el menú actual lo requiere (Nueva Partida / Cargar Partida).
+    """
     if estado["menu"] == "nueva_partida" or estado["menu"] == "cargar_partida":
         # Usamos la posición del "botón" vacío que reservamos antes
         if "posicion_input" in estado:
@@ -219,6 +244,10 @@ def dibujar_input_menu(estado, fuente, ventana, mouse_pos, mi_input):
 
 
 def ejecutar_menu_principal(ventana, estado: dict, mi_input):
+    """
+    Bucle principal de la lógica del menú.
+    Maneja el dibujo de botones, detección de clicks y eventos de teclado para el input.
+    """
     # botones_lista = estado["diccionario_botones"]
     mouse_pos = pygame.mouse.get_pos()
 

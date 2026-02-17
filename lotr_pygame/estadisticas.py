@@ -7,6 +7,10 @@ from botones_funciones import manejo_botones
 import sys
 
 def estadisticas(ventana, jugadores, estado, fuente):
+    """
+    Pantalla de estadísticas. Muestra el Top 10 de mejores puntajes
+    y un botón para volver al menú principal.
+    """
     ventana.fill("Black")
     
     top_10_ordenados = mayor_puntaje(jugadores)
@@ -56,6 +60,10 @@ def estadisticas(ventana, jugadores, estado, fuente):
 
 
 def mayor_puntaje(jugadores):
+    """
+    Filtra los jugadores válidos y retorna una lista con el Top 10
+    de mejores puntajes ordenados descendentemente.
+    """
     jugadores_lista = jugadores["perfiles"]
     
     jugadores_validos = []
@@ -82,6 +90,10 @@ def mayor_puntaje(jugadores):
     return top_10
 
 def ordenar_por_puntaje(lista):
+    """
+    Algoritmo de ordenamiento (Bubble Sort) para ordenar la lista de jugadores
+    según su puntaje de forma descendente.
+    """
     n = len(lista)
     for i in range(n):
         for j in range(0, n - 1 - i):

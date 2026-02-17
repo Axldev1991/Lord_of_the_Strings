@@ -1,8 +1,14 @@
 import sys
+import pygame
+from herramientas import *
 from herramientas import *
 from botones_funciones import manejo_botones
 
 def felicitaciones(ventana, estado, fuente):
+    """
+    Renderiza la pantalla de victoria (Felicitaciones).
+    Muestra el puntaje final, tiempo jugado y un botón para volver al menú.
+    """
     ventana.fill("Black")
     estado["menu"] = "menu_principal"
     fondo = cargar_imagen("lotr_pygame/statics/fondos/felicitaciones.jpg")

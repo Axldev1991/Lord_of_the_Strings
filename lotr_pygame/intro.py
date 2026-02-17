@@ -1,6 +1,10 @@
 from herramientas import *
 
 def presentacion(ventana, fuente, alpha, musica_empezada, fondo_dibujado):
+    """
+    Controlador principal de la escena de presentación (splash screen).
+    Gestiona el fade-in inicial y espera input del usuario para continuar.
+    """
     fondo = cargar_imagen("lotr_pygame/statics/fondos/presentacion.jpg", usar_alpha=True)
 
     if alpha < 255:
@@ -18,6 +22,10 @@ def presentacion(ventana, fuente, alpha, musica_empezada, fondo_dibujado):
 
 
 def ejecutar_presentacion(ventana, fade_velocidad, imagen, alpha, musica_empezada, path_musica):
+    """
+    Ejecuta el efecto visual de fade-in (aparecer gradualmente) de la imagen de fondo
+    y comienza la música.
+    """
     """Muestra progresivamente la imagen con fade-in, y reproduce música si no empezó aún."""
 
     # Iniciar la música si aún no empezó

@@ -6,6 +6,10 @@ from manejo_de_archivos import agregar_o_actualizar_perfil
 from calculos_funciones import desempaquetar_estado
 
 def verificar_game_over(estado) -> bool:
+    """
+    Verifica si el jugador se ha quedado sin vidas.
+    Retorna True si el jugador tiene vidas (juego continúa), False si no (Game Over).
+    """
     diccionario, player = desempaquetar_estado(estado)
     continuar = True
     if player["vidas"] == 0:
@@ -21,15 +25,27 @@ def verificar_game_over(estado) -> bool:
 
 
 def dañar_enemigos(player: dict, vida_enemigo: int):
+    """
+    Resta vida al enemigo basándose en el ataque del jugador.
+    Retorna la vida restante del enemigo.
+    """
     vida_enemigo -= player["ataque"]
     return vida_enemigo
 
 
-def recibir_daño (diccionario, vida_personaje):    
+def recibir_daño (diccionario, vida_personaje):
+    """
+    Resta 1 vida al personaje si responde mal o se acaba el tiempo.
+    Retorna la vida restante del personaje.
+    """    
     vida_personaje -= 1
     return vida_personaje
 
 def obtener_puntos_dificultad(diccionario: dict):
+    """
+    Retorna la cantidad de puntos a sumar/restar según la dificultad seleccionada.
+    Fácil: 10, Media: 20, Difícil (default): 30.
+    """
     puntos = 30
     if diccionario["dificultad"] == "facil":
             puntos = 10
@@ -38,6 +54,11 @@ def obtener_puntos_dificultad(diccionario: dict):
     return puntos
 
 def calcular_puntaje(diccionario: dict, respuesta: str, player: dict):
+    """
+    Compara la respuesta dada con la correcta.
+    Suma o resta puntos al jugador según el resultado.
+    Retorna el puntaje actual.
+    """
     correcta = verificar_respuesta(diccionario, respuesta)
     if correcta:
         player["puntos"] += obtener_puntos_dificultad(diccionario)
@@ -47,6 +68,10 @@ def calcular_puntaje(diccionario: dict, respuesta: str, player: dict):
 
 
 def calcular_vidas_enemigos(enemigo: dict, nivel: int):
+    """
+    Determina la vida máxima del enemigo basándose en el nivel actual del juego.
+    La dificultad aumenta cada 10 niveles.
+    """
     if nivel <= 10:
         dificultad = "facil"
     elif nivel <= 20:
@@ -62,6 +87,11 @@ def calcular_vidas_enemigos(enemigo: dict, nivel: int):
 
 
 def cargar_enemigo(nivel: int, enemigo: dict, vida_enemigo: int, perfil: dict, tdah: int, player: dict, inicio_juego):
+    """
+    Gestiona la progresión de niveles. Si el enemigo muere, aumenta el nivel.
+    Si se llega al nivel 30, termina el juego victoriosamente.
+    Maneja el salto de niveles especial para el modo TDAH.
+    """
     if vida_enemigo == 0:
         if nivel >= 30:
             # fin_juego(perfil)
@@ -82,6 +112,9 @@ def cargar_enemigo(nivel: int, enemigo: dict, vida_enemigo: int, perfil: dict, t
 
 
 def solicitar_opcion_y_calcular_danio(diccionario_preguntas: dict, diccionario_player: dict, vida_enemigo: int, tiempo: int):
+    """
+    (Función para consola) Solicita input con timer, verifica respuesta y calcula el daño.
+    """
     opcion_elegida = input_con_timer(tiempo, len(diccionario_preguntas["opciones"]))
 
     respuesta_elegida = convertir_opcion_elegida_a_str(opcion_elegida, diccionario_preguntas["opciones"])
@@ -92,12 +125,18 @@ def solicitar_opcion_y_calcular_danio(diccionario_preguntas: dict, diccionario_p
 
 
 def calcular_tiempo_dificultad(dificultad: int):
+    """
+    Retorna el tiempo límite para responder según la dificultad numérica.
+    """
     tiempo = 30
     if dificultad == 1:
         tiempo = 10
     return tiempo
 
 def formatear_tiempo(tiempo: float):
+    """
+    Recibe un tiempo en segundos y lo formatea como string 'MM:SS'.
+    """
     minutos = int(tiempo // 60)
     segundos = int(tiempo % 60)
 
@@ -106,6 +145,10 @@ def formatear_tiempo(tiempo: float):
 
 
 def calcular_tiempo_jugado(inicio: float = None, partida_terminada: bool = False):
+    """
+    Calcula el tiempo transcurrido de juego.
+    Si partida_terminada es True, retorna la duración total final.
+    """
     if inicio == None:
         inicio = time.time()
 
@@ -121,6 +164,10 @@ def calcular_tiempo_jugado(inicio: float = None, partida_terminada: bool = False
 
 # ESTO NO VA, LO TRAIGO PARA OBVIAR ERROR:
 def input_con_timer(timeout, maximo):
+    """
+    Implementación de input con tiempo límite para consola.
+    Muestra una cuenta regresiva y captura teclas numéricas.
+    """
     print("")  # Línea para el timer
     start = time.time() # Calcula el tiempo desde que empezo la cuenta
     entrada = ""

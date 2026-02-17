@@ -7,6 +7,10 @@ from calculos_funciones import *
 import pygame
 
 def ingame(ventana, estado, archivos):
+    """
+    Función principal de la pantalla de juego.
+    Maneja el bucle de eventos, renderizado de UI, lógica de tiempo y respuestas.
+    """
     mouse_pos = pygame.mouse.get_pos()
     estado["menu"] = "botones_ingame"
     preguntas_lista, player, enemigo = archivos
@@ -53,6 +57,11 @@ def ingame(ventana, estado, archivos):
     #cambiamos estado["cargar"] = False
 
 def crear_ui(ventana, fuente, player: dict, estado, mouse_pos, tiempo_restante):
+    """
+    Renderiza y gestiona todos los elementos visuales de la interfaz de juego:
+    fondo, personajes, pregunta, botones, vidas, tiempo y texto informativo.
+    También aplica filtros de accesibilidad si están activos.
+    """
 
 
     ui_preguntas = cargar_imagen("lotr_pygame/statics/ui/fondo_preguntas.png", usar_alpha=True)
@@ -88,6 +97,9 @@ def crear_ui(ventana, fuente, player: dict, estado, mouse_pos, tiempo_restante):
     return lista_botones 
 
 def cargar_vida(ventana, vidas):
+    """
+    Dibuja los corazones correspondientes a la vida del jugador en la interfaz.
+    """
     # total vida = 40
     primer_tl_bl = 564
     primer_tr = 564.5
@@ -101,6 +113,9 @@ def cargar_vida(ventana, vidas):
         primer_br += 20
 
 def cargar_opciones(ventana, fuente, mouse_pos, estado):
+    """
+    Genera y dibuja los botones con las opciones de respuesta para la pregunta actual.
+    """
     posiciones = [(110, 455),(420, 455),(110, 515),(420, 515)]
     lista_botones = []
     
@@ -116,6 +131,10 @@ def cargar_opciones(ventana, fuente, mouse_pos, estado):
         
 
 def crear_corazon(ventana, primer_tl_bl, primer_tr, primer_br, vidas, vidas_rango, index):
+    """
+    Función auxiliar para dibujar las partes de un corazón (tl, tr, bl, br)
+    según cuántos cuartos de vida le quedan al jugador.
+    """
     
     ui_corazon_tl = cargar_imagen("lotr_pygame/statics/ui/corazon_tl.png", usar_alpha=True)
     ui_corazon_tr = cargar_imagen("lotr_pygame/statics/ui/corazon_tr.png", usar_alpha=True)
@@ -150,6 +169,9 @@ def crear_corazon(ventana, primer_tl_bl, primer_tr, primer_br, vidas, vidas_rang
 
 
 def cargar_plus(ventana, texto, cantidad, posicion):
+    """
+    Muestra inforamción auxiliar en pantalla (ej: Puntaje, Nivel) con formato clave:valor.
+    """
     fuente = pygame.font.Font("lotr_pygame/statics/fuentes/PressStart2P-Regular.ttf", 15)
     texto = f"{texto}:{cantidad}"
     mostrar_texto(ventana, texto, fuente, posicion, (247, 186, 78), False)

@@ -6,6 +6,10 @@ from calculos_funciones import *
 from estado_juego import *
 
 def manejo_botones(accion_nombre, estado, clave=None, valor=None, texto=None):
+    """
+    Clausura (Closure) que devuelve una función 'accion' vinculada a un botón especifico.
+    Permite pasar parámetros (como clave/valor para opciones) que se ejecutarán al hacer click.
+    """
     def accion():
         if clave is not None:
             globals()[accion_nombre](estado, clave, valor)
@@ -16,9 +20,15 @@ def manejo_botones(accion_nombre, estado, clave=None, valor=None, texto=None):
     return accion
 
 def input_nombre(estado):
+    """
+    Función placeholder para el input de texto.
+    """
     pass
 
 def toggle_opcion(estado, clave, valor):
+    """
+    Actualiza una clave booleana en el estado global (ej. activar/desactivar sonido).
+    """
     estado[clave] = valor
 
 # MENU PRINCIPAL
@@ -44,6 +54,10 @@ def continuar_accesibilidad(estado):
 
 
 def comenzar_partida_nueva(estado):
+    """
+    Valida el nombre ingresado, crea un nuevo perfil de jugador con la configuración seleccionada,
+    y cambia el estado del juego para iniciar la partida (estado 2).
+    """
     if len(estado["nombre"]) > 1:
         # CREO EL NUEVO PERFIL E INICIO EL JUEGO
         perfil_nuevo = cargar_perfil("nuevo")
@@ -63,6 +77,9 @@ def comenzar_partida_nueva(estado):
 
 
 def volver_al_menu(estado):
+    """
+    Regresa al menú principal y resetea el estado de juego si es necesario.
+    """
     estado["menu"] = "menu_principal"
     if estado["estado_juego"] != 1:
         estado["estado_juego"] = 1
@@ -83,6 +100,9 @@ def seleccionar_autismo(estado):
 
 # CARGAR PARTIDA
 def comenzar_partida_cargada(estado):
+    """
+    Inicia el juego cargando un perfil existente.
+    """
     if len(estado["nombre"]) > 1:
 
         agregar_o_actualizar_perfil('perfil_jugador.json')
@@ -93,6 +113,10 @@ def comenzar_partida_cargada(estado):
 
 # EN JUEGO
 def obtener_texto_boton(estado, texto):
+    """
+    Maneja la lógica cuando el usuario selecciona una respuesta en el juego.
+    Verifica la respuesta, aplica daño/puntaje, y chequea condiciones de victoria o derrota.
+    """
     correcta = verificar_respuesta(estado["pregunta_en_uso"], texto)
     jugador = estado["perfil_jugador"]
     player = estado["player"]

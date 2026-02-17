@@ -3,6 +3,11 @@ from herramientas import iniciar_musica
 import pygame
 
 def assets_seleccionados(estado):
+    """
+    Selecciona y carga los sprites del enemigo, fondo y terreno correspondientes
+    al nivel actual y la dificultad de la pregunta.
+    Envía las imagenes ya cargadas (surfaces).
+    """
 
     fondo = cargar_imagen("lotr_pygame/statics/fondos/nivel1.jpg")
     terreno = cargar_imagen("lotr_pygame/statics/terrenos/terreno1.png", usar_alpha=True)
@@ -60,6 +65,11 @@ def assets_seleccionados(estado):
     return enemigo, fondo, terreno
 
 def musica_seleccionada(estado):
+    """
+    Gestiona la lógica de reproducción de música de fondo.
+    Cambia la pista de audio según el estado del juego (menú, niveles, game over)
+    y evita reiniciar el tema si ya está sonando el correcto.
+    """
     estado_juego = estado["estado_juego"]
     nivel = estado["nivel"]
 
@@ -93,6 +103,10 @@ def musica_seleccionada(estado):
 
 
 def efectos_sonido():
+    """
+    Carga y configura los efectos de sonido del juego (daño, ataques, voces de enemigos)
+    en un diccionario para su fácil acceso.
+    """
     sonido = {}
 
     sonido["balrog"] = pygame.mixer.Sound("lotr_pygame/statics/sonidos/soniditos/balrog.mp3")

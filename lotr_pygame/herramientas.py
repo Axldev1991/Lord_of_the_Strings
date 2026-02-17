@@ -1,6 +1,11 @@
 import pygame
 
 def cargar_imagen(path: str, usar_alpha: bool = False):
+    """
+    Carga una imagen desde una ruta.
+    Si usar_alpha es True, conserva la transparencia (convert_alpha),
+    de lo contrario usa convert() simple.
+    """
     # Carga una imagen y si quiero añadirle transparencia le agrego el alpha
     imagen = pygame.image.load(path)
     if usar_alpha:
@@ -9,6 +14,9 @@ def cargar_imagen(path: str, usar_alpha: bool = False):
         return imagen.convert()
 
 def aplicar_transparencia(imagen, alpha=0):
+    """
+    Retorna una copia de la imagen con el nivel de transparencia (alpha) aplicado.
+    """
     # Devuelve una copia de la imagen con transparencia
     imagen_copia = imagen.copy()
     imagen_copia.set_alpha(alpha)
@@ -16,6 +24,9 @@ def aplicar_transparencia(imagen, alpha=0):
 
 
 def iniciar_musica(ruta, volumen=0.5, loop=True):
+    """
+    Carga y reproduce música de fondo. Puede reproducirse en bucle.
+    """
     pygame.mixer.music.stop()
     pygame.mixer.music.load(ruta)
     pygame.mixer.music.set_volume(volumen)
@@ -42,6 +53,10 @@ def fade_in(imagen_original, ventana, posicion=(0, 0), velocidad=0.2, fps=30):
         clock.tick(fps)
 
 def mostrar_texto(ventana, texto, fuente, posicion, color, centrado=True):
+    """
+    Renderiza un texto y lo dibuja en la ventana en la posición dada.
+    Permite centrar el texto respecto a la posición.
+    """
     render = fuente.render(texto, True, color)
     rect = render.get_rect()
     if centrado:
@@ -52,6 +67,10 @@ def mostrar_texto(ventana, texto, fuente, posicion, color, centrado=True):
 
 # VERSION MEJORADA PARA TEXTO LARGO
 def acomodar_texto(ventana, texto, fuente, posicion, color, max_width, centrado=True):
+    """
+    Divide un texto largo en múltiples líneas para que ajuste dentro del ancho máximo (word wrap).
+    Dibuja cada línea en la ventana.
+    """
     palabras = texto.split(' ') # Toma el texto, lo dive por espacios y los guardo en un array
     lineas = []
     linea_actual = ""
@@ -80,6 +99,9 @@ def acomodar_texto(ventana, texto, fuente, posicion, color, max_width, centrado=
 
 
 def centrar(dimension_1: tuple, dimension_2: tuple):
+    """
+    Calcula las coordenadas (x, y) para centrar un objeto de dimension_2 dentro de un espacio de dimension_1.
+    """
     a, b = dimension_1
     c, d = dimension_2
     x = (a - c) // 2
@@ -88,6 +110,9 @@ def centrar(dimension_1: tuple, dimension_2: tuple):
 
 
 def crear_boton(dimension, posicion, ventana, color, hover_color, mouse_pos, click_color=None, fuente=None, texto=None, accion=None):
+    """
+    Inicializa un diccionario que representa un botón con sus propiedades y estado.
+    """
     boton = {}
     boton["Ventana"] = ventana
     boton["dimension"] = dimension
@@ -106,6 +131,9 @@ def crear_boton(dimension, posicion, ventana, color, hover_color, mouse_pos, cli
 
 # MANEJA HOVER Y CLICK
 def dibujar_boton(ventana, btn_dict, mouse_pos):
+    """
+    Dibuja el botón en pantalla y gestiona visualmente el hover y el estado activo.
+    """
     ancho,alto = btn_dict["dimension"]
     if btn_dict.get("activo", False):
         color_actual = btn_dict.get("click_color", btn_dict["hover_color"])
@@ -128,6 +156,9 @@ def dibujar_boton(ventana, btn_dict, mouse_pos):
 
 
 def crear_input(ventana, fuente, color_activo, color_inactivo, posicion, dimension):
+    """
+    Inicializa un diccionario representando una caja de texto (input box).
+    """
     input_text = {}
     input_text["Ventana"] = ventana
     input_text["ColorActivo"] = color_activo
@@ -148,6 +179,9 @@ def crear_input(ventana, fuente, color_activo, color_inactivo, posicion, dimensi
 
 
 def dibujar_input(input_text: dict):
+    """
+    Dibuja la caja de texto y el texto actual dentro de ella.
+    """
     texto = input_text["Fuente"].render(input_text["Texto"], True, input_text["ColorActual"]) # Renderizo texto, el True es antialiasing (para q se vea mejor)
     x, y = input_text["Posicion"]
     input_text["Ventana"].blit(texto, (x+5,y+10)) # Para que no empieze tan en la punta del inputbox
@@ -155,6 +189,10 @@ def dibujar_input(input_text: dict):
 
 
 def escribir(input_text: dict, evento):
+    """
+    Maneja los eventos de teclado para editar el texto del input box
+    (escribir caracteres, borrar con backspace).
+    """
     if evento.key == pygame.K_ESCAPE:
         input_text["Texto"] = ""
     elif evento.key == pygame.K_BACKSPACE:
@@ -164,6 +202,10 @@ def escribir(input_text: dict, evento):
 
 
 def aplicar_filtro_sepia(ventana):
+    """
+    Aplica una capa semitransparente color sepia sobre toda la ventana
+    para simular el efecto de accesibilidad.
+    """
     sepia = pygame.Surface(ventana.get_size(), pygame.SRCALPHA)
     sepia.fill((112, 66, 20, 60))
     ventana.blit(sepia, (0, 0))

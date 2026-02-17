@@ -13,7 +13,12 @@ from estadisticas import estadisticas
 from seleccion_assets import musica_seleccionada
 
 
-def main() -> None:   
+def main() -> None:
+    """
+    Función principal del juego.
+    Inicializa Pygame, carga la configuración y ejecuta el bucle principal (Game Loop).
+    Gestiona la transición entre las diferentes pantallas (intro, menú, juego, game over, estadísticas).
+    """   
     pygame.init()
 
     botones = leer_json('botones.json')
